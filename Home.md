@@ -1,20 +1,39 @@
-Design and implement RESTful APIs that utilize HTTP Methods to handle basic CRUD operations 
-through this simple school registration system.
+Create a C# console program to convert a C# object definition to the Typescript counterpart. 
+An example of the C# object definition as a string input to your code: 
+ 
+“public class Flight 
+{ 
+       public string Carrier { get; set; } 
+       public List<Route> Routes { get; set; } 
+       public int FlightNumber { get; set; } 
+       public long? AgentId { get; set; } 
+       public class Route 
+       { 
+              public string Origin { get; set; } 
+              public string Destination { get; set; } 
+               public int FlightDuration { get; set; } 
+       } 
+}” 
+ 
+The definition of the same object in Typescript as the string output of your code: 
+ 
+“export interface Flight { 
+carrier: string; 
+flightNumber: int; 
+agentId: int; 
+routes: Route[]; 
+} 
+export interface Route { 
+origin: string; 
+destination: string; 
+suburb: string; 
+flightDuration: number; 
+}” 
 
-Each person has Firstname, Lastname, Birthday, Age and it can be student or a teacher.
-Each student has StudentIDNumber, Adviser, OldGPA , IsStarSection.
-Each teacher has HandledStudents, TeacherIDNumber, IsStarSectionAdviser
-Students max population is 25 while teachers is 5.
-
-
-1.	Able to add new student and new teacher
-2.	Able to retrieve all students/teachers
-3.	Able to retrieve specific student or teachers based on StudentIDNumber or TeacherIDNumber, respectively.
-4.	Able to retrieve specific student or teachers based on FirstName or substring of the firstname.
-5.	Able to distinguish if the student is star section or not. 
-* Star section requires > 95 OldGPA. 
-* Only qualified students can be put in StarSectionAdviser.
-5:1 ratio of students into teacher. If teacher is already full, randomly assign to a new teacher. 
-6.	Able to update details
-7.	Able to Delete students only
-8.	Add proper validations. 
+1. A class property can only be a string, an int, a long, a nullable of these types, a list of these 
+types, or a nested class consisting of these data types. 
+2. All class members are public. 
+3. Only one level of class nesting is allowed. 
+4. The definition of the nested class is always at the end of the definition of the parent class. 
+5. No empty lines are presented in the class definition. 
+6. Be mindful of the spaces on the given input string as it might affect your output
